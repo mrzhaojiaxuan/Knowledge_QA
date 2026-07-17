@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+config.py
+faiss/
+*.faiss
+*.pkl
+*.pdf
+*.txt
+.DS_Store
+.vscode/
+.idea/
